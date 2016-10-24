@@ -3,7 +3,7 @@
 ## Must have:
 
 Taal? 
--Nederlands
+-Engels
 
 Welk platform? 
 -Windows PC
