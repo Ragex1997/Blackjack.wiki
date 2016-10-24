@@ -1,7 +1,7 @@
 MileStones:
 (Voor test modules)
 
-1. Inlog Systeem:
+1. Inlog Systeem: Xander
 
 	-Hoofd gebruiker
                 -Heeft een wachtwoord)
@@ -13,14 +13,14 @@ MileStones:
 		-Kan inloggen
 		-Kan uitloggen
 
-2. Gebruikerssysteem:
+2. Gebruikerssysteem: ?
 
 	-Accounts aanmaken/verwijden/weergeven/wijzigen
 	-Credits wijzigen
 	
 	-Icoon aanpassen
 
-3. SpelSysteem:
+3. SpelSysteem: Anthony
 
 	-Spel Starten
 		-Spelers kiezen
@@ -30,6 +30,6 @@ MileStones:
 	-Spel beëindigen
 		-Gegevens updaten
 
-4. Historiek Systeem:
+4. Historiek Systeem: Julianne
 
 	-Geschiedenis opvragen
