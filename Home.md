@@ -5,11 +5,11 @@ Welcome to the Blackjack wiki!
 ## [Requirements](https://github.com/Feddex/Blackjack/wiki/Blackjack-Requirements)
 ## Diagrammen
 * Class
-
 * Squence
 * Activity
 * Use Case
 * Deployment
 * ERD
+
 ## Wireframe
 
