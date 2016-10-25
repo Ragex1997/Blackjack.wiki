@@ -1,5 +1,5 @@
 Welcome to the Blackjack wiki!
 
 
-## [Milestones](https://github.com/Feddex/Blackjack/wiki/Blackjack-Milestones/#)
+## [Milestones](https://github.com/Feddex/Blackjack/wiki/Blackjack-Milestones)
 ## [Requirements](https://github.com/Feddex/Blackjack/wiki/Blackjack-Requirements)
