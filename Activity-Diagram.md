@@ -8,4 +8,5 @@
 
 ### Historiek Systeem
 [historiek] (https://github.com/Feddex/Blackjack/wiki/Activity-Diagram_Historiek)
+<br>
 [game saven] (https://github.com/Feddex/Blackjack/wiki/Activity-Diagram:-Game-Saven)
