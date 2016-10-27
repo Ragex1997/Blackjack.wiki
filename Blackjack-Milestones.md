@@ -30,6 +30,6 @@ MileStones:
 	-Spel beëindigen
 		-Gegevens updaten
 
-4. Historiek Systeem: Julianne
+4. Historiek Systeem: Julie-Ann
 
 	-Geschiedenis opvragen
