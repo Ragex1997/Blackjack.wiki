@@ -5,11 +5,11 @@ Welcome to the Blackjack wiki!
 ## [Requirements](https://github.com/Feddex/Blackjack/wiki/Blackjack-Requirements)
 ## Diagrammen
 * [Class](https://github.com/Feddex/Blackjack/wiki/Class-Diagram)
-* Squence
-* Activity
-* Use Case
-* Deployment
-* ERD
+* [Squence](https://github.com/Feddex/Blackjack/wiki/Squence-Diagram)
+* [Activity](https://github.com/Feddex/Blackjack/wiki/Activity-Diagram)
+* [Use Case](https://github.com/Feddex/Blackjack/wiki/UseCase-Diagram)
+* [Deployment](https://github.com/Feddex/Blackjack/wiki/Deployment-Diagram)
+* [ERD](https://github.com/Feddex/Blackjack/wiki/ERD-Diagram)
 
 ## Wireframe
 
