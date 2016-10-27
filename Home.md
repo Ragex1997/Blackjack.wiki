@@ -11,5 +11,5 @@ Welcome to the Blackjack wiki!
 * [Deployment](https://github.com/Feddex/Blackjack/wiki/Deployment-Diagram)
 * [ERD](https://github.com/Feddex/Blackjack/wiki/ERD-Diagram)
 
-## Wireframe
+## [Wireframe](https://github.com/Feddex/Blackjack/wiki/WireFrame)
 
