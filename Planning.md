@@ -14,4 +14,6 @@ Wireframes opmaken tegen: 24/10
 * Historiek Systeem 29/30
 * Spel Systeem 03/11
 
+* Test rapport 09/11
+
 Voorstelling na de vakantie 08/10
