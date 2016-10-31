@@ -13,7 +13,7 @@ MileStones:
 		-Kan inloggen
 		-Kan uitloggen
 
-2. Gebruikerssysteem: ?
+2. Gebruikerssysteem: ?Julie-Ann/Xander
 
 	-Accounts aanmaken/verwijden/weergeven/wijzigen
 	-Credits wijzigen
