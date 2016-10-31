@@ -22,7 +22,7 @@ Visueel:
 
 Funcionaliteit:
 
-	-Voor max 5 personen dus max met 1 dek op 1 platform
+	-Voor max 4 personen dus max met 1 dek op 1 platform
  
 	-Je moet ook alleen kunnen spelen
 
