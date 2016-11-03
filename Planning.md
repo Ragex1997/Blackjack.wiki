@@ -10,8 +10,8 @@ Wireframes opmaken tegen: 24/10
 
 ### Milstones
 * Inlog Systeem 04/11
-* Gebruikers Systeem 28/30
-* Historiek Systeem 29/30
+* Gebruikers Systeem 04/11
+* Historiek Systeem 04/11
 * Spel Systeem 03/11
 
 * Test rapport 09/11
