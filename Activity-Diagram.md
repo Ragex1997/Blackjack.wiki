@@ -6,7 +6,7 @@
 [gebruiker toevoegen](https://github.com/Feddex/Blackjack/blob/master/Diagrammen/Activity%2520Diagram/ActivityDiagram_GebruikerToevoegen.JPG)
 
 ### SpelSysteem
-![Spel verloop](Blackjack/Diagrammen/Activity%20Diagram/ActivityGame.PNG)
+![Spel verloop](https://github.com/Feddex/Blackjack/blob/master/Diagrammen/Activity%2520Diagram/ActivityUserSelection.PNG?raw=true)
 
 ![Gebruikers toevoegen](Blackjack/Diagrammen/Activity%20Diagram/ActivityUserSelection.PNG)
 
