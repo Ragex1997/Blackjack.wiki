@@ -4,7 +4,11 @@
 [Accountbeheer](https://github.com/Feddex/Blackjack/wiki/Activity-Diagram:-Beheer-tonen)
 
 [gebruiker toevoegen](https://github.com/Feddex/Blackjack/blob/master/Diagrammen/Activity%2520Diagram/ActivityDiagram_GebruikerToevoegen.JPG)
+
 ### SpelSysteem
+![Spel verloop](Blackjack/Diagrammen/Activity%20Diagram/ActivityGame.PNG)
+
+![Gebruikers toevoegen](Blackjack/Diagrammen/Activity%20Diagram/ActivityUserSelection.PNG)
 
 ### Historiek Systeem
 [historiek] (https://github.com/Feddex/Blackjack/wiki/Activity-Diagram_Historiek)
