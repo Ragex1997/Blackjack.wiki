@@ -1,6 +1,6 @@
 ### Inlog Systeem
 
-https://github.com/Feddex/Blackjack/blob/master/Diagrammen/Use%2520Case%2520Diagram/Use%20Case%20LoginSystem.PNG
+![](https://github.com/Feddex/Blackjack/blob/master/Diagrammen/Use%2520Case%2520Diagram/Use%20Case%20LoginSystem.PNG)
 
 ### Gebruikerssysteem
 
