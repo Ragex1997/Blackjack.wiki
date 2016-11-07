@@ -1,7 +1,7 @@
 * [Card](https://github.com/Feddex/Blackjack/wiki/Sequence_Card)
 * [Deck](https://github.com/Feddex/Blackjack/wiki/Sequence_Deck)
 * [Hand](https://github.com/Feddex/Blackjack/wiki/Sequence_Hand)
-* User
-* HeadUser
-* Dealer
-* Game
+* [User](https://github.com/Feddex/Blackjack/wiki/Sequence_User)
+* [HeadUser](https://github.com/Feddex/Blackjack/wiki/Sequence_HeadUser)
+* [Dealer](https://github.com/Feddex/Blackjack/wiki/Sequence_Dealer)
+* [Game](https://github.com/Feddex/Blackjack/wiki/Sequence_Game)
