@@ -33,7 +33,7 @@ MileStones:
 
 		-Gegevens updaten
 
-        [Test rapport](https://github.com/Feddex/Blackjack/blob/master/Testrapport%20milstone%20Spel%20Systeem.xlsx)
+[Test rapport](https://github.com/Feddex/Blackjack/blob/master/Testrapport%20milstone%20Spel%20Systeem.xlsx)
 
 4. Historiek Systeem: Julie-Ann
 
