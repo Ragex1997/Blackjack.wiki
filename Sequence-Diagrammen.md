@@ -1,5 +1,5 @@
 * [Card](https://github.com/Feddex/Blackjack/wiki/Card)
-* Deck
+* [Deck](https://github.com/Feddex/Blackjack/wiki/Deck)
 * Hand
 * User
 * HeadUser
