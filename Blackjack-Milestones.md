@@ -4,7 +4,8 @@ MileStones:
 1. Inlog Systeem: Xander
 
 	-Hoofd gebruiker
-                -Heeft een wachtwoord)
+
+                -Heeft een wachtwoord
 		-Kan inloggen
 		-Kan uitloggen
 		-Kan wachtwoord wijzigen
