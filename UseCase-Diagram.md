@@ -8,7 +8,7 @@
 
 Spel functies
 
-SelectBet U1
+Select Bet U1
 Play U2
 Hit U3
 Stand U4
