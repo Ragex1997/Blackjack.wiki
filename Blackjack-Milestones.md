@@ -3,11 +3,11 @@ MileStones:
 
 1. Inlog Systeem: Xander
 
-	       -Hoofd gebruiker
-                -Heeft een wachtwoord
-		-Kan inloggen
-		-Kan uitloggen
-		-Kan wachtwoord wijzigen
+	-Hoofd gebruiker
+        -Heeft een wachtwoord
+	-Kan inloggen
+	-Kan uitloggen
+	-Kan wachtwoord wijzigen
 		
 	-Gewone gebruiker
 
@@ -33,7 +33,7 @@ MileStones:
 
 		-Gegevens updaten
 
-         [Test rapport](https://github.com/Feddex/Blackjack/blob/master/Testrapport%20milstone%20Spel%20Systeem.xlsx)
+        [Test rapport](https://github.com/Feddex/Blackjack/blob/master/Testrapport%20milstone%20Spel%20Systeem.xlsx)
 
 4. Historiek Systeem: Julie-Ann
 
