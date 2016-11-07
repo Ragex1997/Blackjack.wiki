@@ -4,12 +4,14 @@ MileStones:
 1. Inlog Systeem: Xander
 
 	-Hoofd gebruiker
+
                 -Heeft een wachtwoord)
 		-Kan inloggen
 		-Kan uitloggen
 		-Kan wachtwoord wijzigen
 		
 	-Gewone gebruiker
+
 		-Kan inloggen
 		-Kan uitloggen
 
@@ -23,11 +25,13 @@ MileStones:
 3. SpelSysteem: Anthony
 
 	-Spel Starten
+
 		-Spelers kiezen
 	
 	-Spel Spelen
 		
 	-Spel beëindigen
+
 		-Gegevens updaten
 
 4. Historiek Systeem: Julie-Ann
