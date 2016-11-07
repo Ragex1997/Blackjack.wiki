@@ -7,9 +7,9 @@
 ### SpelSysteem
 
 Spel functies
-![Game](https://github.com/Feddex/Blackjack/blob/master/Diagrammen/Use%2520Case%2520Diagram/UseCaseGame.PNG?raw=true)
+![Game](https://github.com/Feddex/Blackjack/blob/master/Diagrammen/Use%2520Case%2520Diagram/UseCaseGame.PNG)
 
 Gebruikers selecteren
-![UserSelection](https://github.com/Feddex/Blackjack/blob/master/Diagrammen/Use%2520Case%2520Diagram/UseCaseUserSelection.PNG?raw=true)
+[UserSelection(https://github.com/Feddex/Blackjack/blob/master/Diagrammen/Use%2520Case%2520Diagram/UseCaseUserSelection.PNG)
 
 ### Historiek Systeem
