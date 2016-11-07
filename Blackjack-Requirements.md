@@ -15,20 +15,20 @@ Visueel:
 
 	 En de waarde van hun hand
 
-	-Kinder thema(kind vriendelijk)
+	-Kinder thema(kind vriendelijk Star Wars)
 
 	-inzet: geen echt geld
 
 
 Funcionaliteit:
 
-	-Voor max 4 personen dus max met 1 dek op 1 platform
+	-Voor max 4 personen dus max met 1 dek op 1 tafel
  
 	-Je moet ook alleen kunnen spelen
 
 	-minimum inzet: 1
 
-	-maximum: geen
+	-maximum: Je balance
 
 	-Alleen hit and stand dus geen insurance…
 
